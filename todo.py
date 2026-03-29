@@ -20,7 +20,7 @@ class Todo:
         for todo in self.todos:
             if todo["id"] == id:
                 todo["todo"] = new_todo
-                print(f"✏️  Todo #{id} updated")
+                print(f"✏️ Todo #{id} updated")
                 return
             
         print(f"⚠️ No todo found with ID {id}")
